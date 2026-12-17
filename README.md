@@ -1,0 +1,95 @@
+# Chattriva – Real-Time Chat Application
+
+**Connect. Converse. Belong.**
+
+Chattriva is a real-time messaging application built using the MERN stack. It allows users to communicate with each other through a modern and responsive interface, with secure authentication and real-time messaging functionality.
+
+## 🚀 Features
+
+- **User Authentication:** Secure user registration and login.
+- **Real-Time Messaging:** Instant messaging using Socket.IO.
+- **Online Users:** See which users are currently online.
+- **Profile Management:** View and update user profile information.
+- **Protected Routes:** Restrict access to authenticated users.
+- **Responsive UI:** Modern interface built with React and Tailwind CSS.
+- **Theme Support:** DaisyUI-powered theme customization.
+- **Secure Authentication:** JWT-based authentication.
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- DaisyUI
+- Zustand
+- Axios
+- Socket.IO Client
+- React Router DOM
+- React Hot Toast
+- Lucide React
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- Socket.IO
+- JSON Web Token (JWT)
+- Bcrypt.js
+- Cookie Parser
+- CORS
+
+## 📁 Project Structure
+
+```text
+Chattriva/
+│
+├── Backend/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── lib/
+│   ├── server.js
+│   └── package.json
+│
+├── Frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── store/
+│   │   ├── lib/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   └── package.json
+│
+└── README.md
+```
+
+Open the local URL shown in your terminal to access Chattriva.
+
+## 🔐 Environment Variables
+
+Configure the required environment variables before running the application.
+
+Never upload your `.env` files or expose your database credentials and JWT secret on GitHub.
+
+Example:
+
+- Login Page
+- Signup Page
+- Home / Chat Page
+- Profile Page
+- Settings Page
+
+## 👨‍💻 Author
+
+**Rishabh Kumar**
+
+GitHub: https://github.com/rishabhsingh8651-art
+
+## 📄 License
+
+This project is created for educational and learning purposes.
