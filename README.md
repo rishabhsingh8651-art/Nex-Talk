@@ -1,8 +1,8 @@
-# Chattriva – Real-Time Chat Application
+# NexTalk – Real-Time Chat Application
 
 **Connect. Converse. Belong.**
 
-Chattriva is a real-time messaging application built using the MERN stack. It allows users to communicate with each other through a modern and responsive interface, with secure authentication and real-time messaging functionality.
+NexTalk is a real-time messaging application built using the MERN stack. It allows users to communicate with each other through a modern and responsive interface, with secure authentication and real-time messaging functionality.
 
 ## 🚀 Features
 
@@ -43,7 +43,7 @@ Chattriva is a real-time messaging application built using the MERN stack. It al
 ## 📁 Project Structure
 
 ```text
-Chattriva/
+NexTalk/
 │
 ├── Backend/
 │   ├── controllers/
@@ -68,13 +68,37 @@ Chattriva/
 └── README.md
 ```
 
-Open the local URL shown in your terminal to access Chattriva.
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/nextalk-chat-app.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd nextalk-chat-app
+```
+
+### 3. Backend Setup
+
+```bash
+cd Backend
+npm install
+```
+
+Create a `.env` file inside the Backend folder and configure your environment variables according to your backend code.
+
+Open the local URL shown in your terminal to access NexTalk.
 
 ## 🔐 Environment Variables
 
 Configure the required environment variables before running the application.
 
 Never upload your `.env` files or expose your database credentials and JWT secret on GitHub.
+
 
 Example:
 
